@@ -1,0 +1,17 @@
+# Build directory
+/build/
+
+# Meson
+/.mesonpy-native/
+meson-private/
+meson-logs/
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.o
+*.so
+*.a
+*.swp
+*~
